@@ -1,7 +1,7 @@
 import Hero from "./Hero";
 import Features from "./Features";
 import ApprovalWorkflow from "./ApprovalWorkflow";
-import AccessAuditSection from "./AccessAudit";
+import Access from "./Access";
 import TechStack from "./TechStack";
 
 export function LandingPage() {
@@ -10,7 +10,7 @@ export function LandingPage() {
       <Hero />
       <Features />
       <ApprovalWorkflow />
-      <AccessAuditSection />
+      <Access />
       <TechStack />
     </div>
   );

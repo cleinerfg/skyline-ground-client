@@ -1,7 +1,7 @@
 import { Check, Users, X } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
-type Role = "owner" | "admin" | "member";
+type Role = "owner" | "admin" | "contributor";
 
 interface RoleConfig {
   id: Role;
@@ -17,34 +17,39 @@ interface Permission {
 const ROLES: RoleConfig[] = [
   { id: "owner", label: "Owner" },
   { id: "admin", label: "Admin" },
-  { id: "member", label: "Member" },
+  { id: "contributor", label: "Contributor" },
 ];
 
 const PERMISSIONS: Permission[] = [
   {
     id: "view-data",
     label: "View project data",
-    access: { owner: true, admin: true, member: true },
+    access: { owner: true, admin: true, contributor: true },
   },
   {
     id: "add-costs",
     label: "Add costs & capital",
-    access: { owner: true, admin: true, member: true },
+    access: { owner: true, admin: true, contributor: true },
   },
   {
     id: "review-approve",
     label: "Review & approve",
-    access: { owner: true, admin: true, member: false },
+    access: { owner: true, admin: true, contributor: false },
   },
   {
-    id: "manage-members",
-    label: "Manage members",
-    access: { owner: true, admin: true, member: false },
+    id: "property-settings",
+    label: "Property settings",
+    access: { owner: true, admin: true, contributor: false },
   },
   {
     id: "project-settings",
     label: "Project settings",
-    access: { owner: true, admin: false, member: false },
+    access: { owner: true, admin: true, contributor: false },
+  },
+  {
+    id: "manage-member-roles",
+    label: "Manage member roles",
+    access: { owner: true, admin: false, contributor: false },
   },
 ];
 
