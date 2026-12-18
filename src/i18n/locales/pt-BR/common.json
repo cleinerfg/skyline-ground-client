@@ -2,5 +2,16 @@
   "language": {
     "label": "Idioma",
     "name": { "en": "English", "pt-BR": "Português (Brasil)" }
+  },
+  "header": {
+    "nav": {
+      "features": "Funcionalidades",
+      "approval": "Aprovação",
+      "access": "Acesso",
+      "stack": "Tecnologias"
+    },
+    "signIn": "Entrar",
+    "getStarted": "Começar",
+    "openMenu": "Abrir menu"
   }
 }
