@@ -23,7 +23,7 @@ export function SummaryCard({
   const clampProgress = Math.min(Math.max(progress, 0), 100);
 
   return (
-    <Card>
+    <Card className="justify-between">
       <CardHeader className="pb-2">
         <CardDescription>{description}</CardDescription>
         <CardTitle className="text-2xl">{value}</CardTitle>
