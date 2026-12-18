@@ -4,5 +4,12 @@
     "description": "Gerencie projetos, propriedades, custos, aportes de capital, funções da equipe e fluxos de aprovação em um só lugar. Mantenha todas as informações confiáveis.",
     "getStarted": "Começar",
     "signIn": "Entrar"
+  },
+  "dashboard": {
+    "overview": "Visão geral",
+    "approvedCosts": "Custos aprovados",
+    "budgetProgress": "70% do orçamento",
+    "capitalInjected": "Capital aportado",
+    "contributionsProgress": "58% dos aportes planejados"
   }
 }

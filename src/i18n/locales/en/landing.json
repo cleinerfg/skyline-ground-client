@@ -4,5 +4,12 @@
     "description": "Manage projects, properties, costs, capital injections, team roles and approval workflows in one place. Keep every number trustworthy.",
     "getStarted": "Get started",
     "signIn": "Sign in"
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "approvedCosts": "Approved costs",
+    "budgetProgress": "70% of budget",
+    "capitalInjected": "Capital injected",
+    "contributionsProgress": "58% of planned contributions"
   }
 }
