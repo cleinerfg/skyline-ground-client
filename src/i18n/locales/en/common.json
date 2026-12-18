@@ -13,5 +13,10 @@
     "signIn": "Sign in",
     "getStarted": "Get started",
     "openMenu": "Open menu"
+  },
+  "footer": {
+    "description": "Real estate project management, costs, capital injections and construction in one place.",
+    "copyright": "© {{year}} Skyline Ground. All rights reserved.",
+    "tagline": "Built for smarter real estate management."
   }
 }
