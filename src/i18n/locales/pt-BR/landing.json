@@ -63,5 +63,10 @@
       "project-settings": "Configurações do projeto",
       "manage-member-roles": "Gerenciar funções dos membros"
     }
+  },
+  "stack": {
+    "badge": "Tecnologias utilizadas",
+    "title": "Uma aplicação full-stack de ponta a ponta",
+    "description": "Uma API Spring Boot com PostgreSQL e um cliente React + TypeScript, projetados em torno de um modelo relacional com funções, revisões e histórico."
   }
 }
