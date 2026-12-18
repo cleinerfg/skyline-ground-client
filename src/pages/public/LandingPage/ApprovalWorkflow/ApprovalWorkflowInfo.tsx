@@ -4,14 +4,15 @@ import { Badge } from "@/components/ui/badge";
 const workflowFeatures = [
   "Pending, approved and rejected states",
   "Reviewer and review date stored on every entry",
-  "Applies to project, property and step costs",
-  "Applies to capital injections too",
+  "Applies to costs and capital injections",
 ];
 
 export function ApprovalWorkflowInfo() {
   return (
     <div>
-      <Badge variant="secondary">Approval workflow</Badge>
+      <div className="flex justify-center">
+        <Badge variant="secondary">Approval workflow</Badge>
+      </div>
       <h2 className="mt-4 text-3xl font-bold tracking-tight md:text-4xl">
         Only reviewed numbers make it into your budget
       </h2>
