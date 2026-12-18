@@ -42,5 +42,26 @@
       "review": "Responsável e data da revisão registrados em cada lançamento",
       "scope": "Aplicável a custos e aportes de capital"
     }
+  },
+  "access": {
+    "badge": "Acesso",
+    "title": "O nível de acesso adequado para cada pessoa",
+    "description": "Cada usuário pode ser proprietário de projetos e possuir vários membros com funções específicas. As permissões são restritas a cada projeto: um Administrador em um projeto pode gerenciar somente aquele projeto, enquanto atua como membro comum, sem permissões especiais, em outro.",
+    "matrix": {
+      "title": "Funções do projeto"
+    },
+    "roles": {
+      "owner": "Proprietário",
+      "admin": "Administrador",
+      "contributor": "Colaborador"
+    },
+    "permissions": {
+      "view-data": "Visualizar dados do projeto",
+      "add-costs": "Adicionar custos e aportes",
+      "review-approve": "Revisar e aprovar",
+      "property-settings": "Configurações dos imóveis",
+      "project-settings": "Configurações do projeto",
+      "manage-member-roles": "Gerenciar funções dos membros"
+    }
   }
 }

@@ -42,5 +42,26 @@
       "review": "Reviewer and review date stored on every entry",
       "scope": "Applies to costs and capital injections"
     }
+  },
+  "access": {
+    "badge": "Access",
+    "title": "The right access for every person",
+    "description": "Every user can own projects and have multiple members with specific roles. Permissions stay strictly scoped to each project: an Admin in one project can manage only that project, while acting as a standard member without special permissions in another.",
+    "matrix": {
+      "title": "Project roles"
+    },
+    "roles": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "contributor": "Contributor"
+    },
+    "permissions": {
+      "view-data": "View project data",
+      "add-costs": "Add costs & capital",
+      "review-approve": "Review & approve",
+      "property-settings": "Property settings",
+      "project-settings": "Project settings",
+      "manage-member-roles": "Manage member roles"
+    }
   }
 }
