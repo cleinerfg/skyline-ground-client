@@ -1,10 +1,13 @@
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 import { Button } from "@/components/ui/button.tsx";
 import { Input } from "@/components/ui/input.tsx";
 import { Label } from "@/components/ui/label.tsx";
 
 export function LoginPage() {
+  const { t } = useTranslation("auth");
+
   function handleSubmit(event: React.SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     // TODO: call auth service
@@ -14,35 +17,27 @@ export function LoginPage() {
     <div className="space-y-6">
       <div className="space-y-2">
         <h1 className="text-2xl font-semibold tracking-tight text-foreground">
-          Welcome back
+          {t("login.title")}
         </h1>
         <p className="text-sm text-muted-foreground">
-          Enter your credentials to access your account.
+          {t("login.description")}
         </p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="space-y-2">
-          <Label htmlFor="email">Email</Label>
+          <Label htmlFor="email">{t("login.email.label")}</Label>
           <Input
             id="email"
             type="email"
             autoComplete="email"
-            placeholder="you@example.com"
+            placeholder={t("login.email.placeholder")}
             required
           />
         </div>
 
         <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <Label htmlFor="password">Password</Label>
-            <Link
-              to="/forgot-password"
-              className="text-xs text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
-            >
-              Forgot password?
-            </Link>
-          </div>
+          <Label htmlFor="password">{t("login.password.label")}</Label>
           <Input
             id="password"
             type="password"
@@ -52,17 +47,17 @@ export function LoginPage() {
         </div>
 
         <Button type="submit" className="w-full">
-          Sign in
+          {t("login.submit")}
         </Button>
       </form>
 
       <p className="text-center text-sm text-muted-foreground">
-        Don&apos;t have an account?{" "}
+        {t("login.noAccount")}{" "}
         <Link
           to="/register"
           className="font-medium text-primary underline-offset-4 hover:underline"
         >
-          Create one
+          {t("login.createAccount")}
         </Link>
       </p>
     </div>
