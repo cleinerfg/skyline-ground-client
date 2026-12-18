@@ -11,5 +11,26 @@
     "budgetProgress": "70% do orçamento",
     "capitalInjected": "Capital aportado",
     "contributionsProgress": "58% dos aportes planejados"
+  },
+  "features": {
+    "badge": "Recursos",
+    "title": "Tudo o que você precisa",
+    "description": "Do primeiro tijolo à entrega final, gerencie todo o ciclo de vida dos seus projetos.",
+    "projectManagement": {
+      "title": "Gestão de Projetos",
+      "description": "Planeje, ative, pause e conclua projetos imobiliários em um só lugar."
+    },
+    "propertyPortfolio": {
+      "title": "Portfólio de Imóveis",
+      "description": "Organize casas, apartamentos, kitnets, unidades comerciais, industriais e edifícios dentro de cada projeto."
+    },
+    "multiLevelCosts": {
+      "title": "Custos Multinível",
+      "description": "Registre custos nos níveis do projeto e dos imóveis."
+    },
+    "capitalInjection": {
+      "title": "Aportes de Capital",
+      "description": "Registre cada aporte e mantenha os investidores alinhados com um histórico revisado."
+    }
   }
 }

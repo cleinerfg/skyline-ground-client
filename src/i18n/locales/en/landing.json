@@ -11,5 +11,26 @@
     "budgetProgress": "70% of budget",
     "capitalInjected": "Capital injected",
     "contributionsProgress": "58% of planned contributions"
+  },
+  "features": {
+    "badge": "Features",
+    "title": "Everything you need",
+    "description": "From the first brick to the final delivery, manage the full lifecycle of your projects.",
+    "projectManagement": {
+      "title": "Project Management",
+      "description": "Plan, activate, pause and complete real estate projects, all in one place."
+    },
+    "propertyPortfolio": {
+      "title": "Property Portfolio",
+      "description": "Organize homes, apartments, kitnets, commercial, industrial units and buildings inside each project."
+    },
+    "multiLevelCosts": {
+      "title": "Multi-level Costs",
+      "description": "Register costs at the project and property levels."
+    },
+    "capitalInjection": {
+      "title": "Capital Injection",
+      "description": "Record every contribution and keep investors aligned with a reviewed history."
+    }
   }
 }
