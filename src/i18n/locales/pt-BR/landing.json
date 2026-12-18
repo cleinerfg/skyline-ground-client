@@ -32,5 +32,15 @@
       "title": "Aportes de Capital",
       "description": "Registre cada aporte e mantenha os investidores alinhados com um histórico revisado."
     }
+  },
+  "approval": {
+    "badge": "Fluxo de aprovação",
+    "title": "Somente valores revisados entram no seu orçamento",
+    "description": "Todo custo e aporte de capital começa como pendente. Um responsável aprova ou rejeita o registro, e a decisão fica armazenada com a identificação de quem realizou a revisão e quando ela ocorreu.",
+    "features": {
+      "pending": "Estados pendente, aprovado e rejeitado",
+      "review": "Responsável e data da revisão registrados em cada lançamento",
+      "scope": "Aplicável a custos e aportes de capital"
+    }
   }
 }

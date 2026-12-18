@@ -32,5 +32,15 @@
       "title": "Capital Injection",
       "description": "Record every contribution and keep investors aligned with a reviewed history."
     }
+  },
+  "approval": {
+    "badge": "Approval workflow",
+    "title": "Only reviewed numbers make it into your budget",
+    "description": "Every cost and capital injection starts as pending. A reviewer approves or rejects it, and the decision is recorded with who reviewed it and when.",
+    "features": {
+      "pending": "Pending, approved and rejected states",
+      "review": "Reviewer and review date stored on every entry",
+      "scope": "Applies to costs and capital injections"
+    }
   }
 }
