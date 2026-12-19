@@ -1,6 +1,10 @@
+import { useTranslation } from "react-i18next";
+
 import { SummaryCard } from "./SummaryCard";
 
 export function DashboardPreview() {
+  const { t } = useTranslation("landing");
+
   return (
     <div className="relative mx-auto max-w-5xl px-6">
       <div className="rounded-2xl border bg-card/50 p-4 shadow-2xl backdrop-blur md:p-6">
@@ -9,29 +13,24 @@ export function DashboardPreview() {
           <span className="h-3 w-3 rounded-full bg-muted-foreground/30" />
           <span className="h-3 w-3 rounded-full bg-muted-foreground/30" />
 
-          <span className="ml-3 text-xs text-muted-foreground">Overview</span>
+          <span className="ml-3 text-xs text-muted-foreground">
+            {t("dashboard.overview")}
+          </span>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-4 md:grid-cols-2">
           <SummaryCard
-            description="Approved costs"
-            value="$4.2M / $6.0M"
+            description={t("dashboard.approvedCosts")}
+            value="R$4.2M / R$6.0M"
             progress={70}
-            footerText="70% of budget"
+            footerText={t("dashboard.budgetProgress")}
           />
 
           <SummaryCard
-            description="Capital injected"
-            value="$3.5M"
+            description={t("dashboard.capitalInjected")}
+            value="R$3.5M"
             progress={58}
-            footerText="58% of planned contributions"
-          />
-
-          <SummaryCard
-            description="Construction progress"
-            value="Step 6 of 10"
-            progress={60}
-            footerText="Structure · active"
+            footerText={t("dashboard.contributionsProgress")}
           />
         </div>
       </div>

@@ -1,0 +1,22 @@
+{
+  "language": {
+    "label": "Idioma",
+    "name": { "en": "English", "pt-BR": "Português (Brasil)" }
+  },
+  "header": {
+    "nav": {
+      "features": "Funcionalidades",
+      "approval": "Aprovação",
+      "access": "Acesso",
+      "stack": "Tecnologias"
+    },
+    "signIn": "Entrar",
+    "getStarted": "Começar",
+    "openMenu": "Abrir menu"
+  },
+  "footer": {
+    "description": "Gestão de projetos imobiliários, custos, aportes de capital e obras em um só lugar.",
+    "copyright": "© {{year}} Skyline Ground. Todos os direitos reservados.",
+    "tagline": "Feito para uma gestão imobiliária mais inteligente."
+  }
+}

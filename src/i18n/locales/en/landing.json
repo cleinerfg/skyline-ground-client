@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": "Build smarter with",
+    "description": "Manage projects, properties, costs, capital injections, team roles and approval workflows in one place. Keep every number trustworthy.",
+    "getStarted": "Get started",
+    "signIn": "Sign in"
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "approvedCosts": "Approved costs",
+    "budgetProgress": "70% of budget",
+    "capitalInjected": "Capital injected",
+    "contributionsProgress": "58% of planned contributions"
+  },
+  "features": {
+    "badge": "Features",
+    "title": "Everything you need",
+    "description": "From the first brick to the final delivery, manage the full lifecycle of your projects.",
+    "projectManagement": {
+      "title": "Project Management",
+      "description": "Plan, activate, pause and complete real estate projects, all in one place."
+    },
+    "propertyPortfolio": {
+      "title": "Property Portfolio",
+      "description": "Organize homes, apartments, kitnets, commercial, industrial units and buildings inside each project."
+    },
+    "multiLevelCosts": {
+      "title": "Multi-level Costs",
+      "description": "Register costs at the project and property levels."
+    },
+    "capitalInjection": {
+      "title": "Capital Injection",
+      "description": "Record every contribution and keep investors aligned with a reviewed history."
+    }
+  },
+  "approval": {
+    "badge": "Approval workflow",
+    "title": "Only reviewed numbers make it into your budget",
+    "description": "Every cost and capital injection starts as pending. A reviewer approves or rejects it, and the decision is recorded with who reviewed it and when.",
+    "features": {
+      "pending": "Pending, approved and rejected states",
+      "review": "Reviewer and review date stored on every entry",
+      "scope": "Applies to costs and capital injections"
+    }
+  },
+  "access": {
+    "badge": "Access",
+    "title": "The right access for every person",
+    "description": "Every user can own projects and have multiple members with specific roles. Permissions stay strictly scoped to each project: an Admin in one project can manage only that project, while acting as a standard member without special permissions in another.",
+    "matrix": {
+      "title": "Project roles"
+    },
+    "roles": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "contributor": "Contributor"
+    },
+    "permissions": {
+      "view-data": "View project data",
+      "add-costs": "Add costs & capital",
+      "review-approve": "Review & approve",
+      "property-settings": "Property settings",
+      "project-settings": "Project settings",
+      "manage-member-roles": "Manage member roles"
+    }
+  },
+  "stack": {
+    "badge": "Built with",
+    "title": "A full-stack project, end to end",
+    "description": "A Spring Boot API backed by PostgreSQL and a React + TypeScript client, designed around a relational model with roles, reviews and history."
+  }
+}

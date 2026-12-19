@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": "Gerencie seus projetos de forma inteligente com",
+    "description": "Gerencie projetos, propriedades, custos, aportes de capital, funções da equipe e fluxos de aprovação em um só lugar. Mantenha todas as informações confiáveis.",
+    "getStarted": "Começar",
+    "signIn": "Entrar"
+  },
+  "dashboard": {
+    "overview": "Visão geral",
+    "approvedCosts": "Custos aprovados",
+    "budgetProgress": "70% do orçamento",
+    "capitalInjected": "Capital aportado",
+    "contributionsProgress": "58% dos aportes planejados"
+  },
+  "features": {
+    "badge": "Recursos",
+    "title": "Tudo o que você precisa",
+    "description": "Do primeiro tijolo à entrega final, gerencie todo o ciclo de vida dos seus projetos.",
+    "projectManagement": {
+      "title": "Gestão de Projetos",
+      "description": "Planeje, ative, pause e conclua projetos imobiliários em um só lugar."
+    },
+    "propertyPortfolio": {
+      "title": "Portfólio de Imóveis",
+      "description": "Organize casas, apartamentos, kitnets, unidades comerciais, industriais e edifícios dentro de cada projeto."
+    },
+    "multiLevelCosts": {
+      "title": "Custos Multinível",
+      "description": "Registre custos nos níveis do projeto e dos imóveis."
+    },
+    "capitalInjection": {
+      "title": "Aportes de Capital",
+      "description": "Registre cada aporte e mantenha os investidores alinhados com um histórico revisado."
+    }
+  },
+  "approval": {
+    "badge": "Fluxo de aprovação",
+    "title": "Somente valores revisados entram no seu orçamento",
+    "description": "Todo custo e aporte de capital começa como pendente. Um responsável aprova ou rejeita o registro, e a decisão fica armazenada com a identificação de quem realizou a revisão e quando ela ocorreu.",
+    "features": {
+      "pending": "Estados pendente, aprovado e rejeitado",
+      "review": "Responsável e data da revisão registrados em cada lançamento",
+      "scope": "Aplicável a custos e aportes de capital"
+    }
+  },
+  "access": {
+    "badge": "Acesso",
+    "title": "O nível de acesso adequado para cada pessoa",
+    "description": "Cada usuário pode ser proprietário de projetos e possuir vários membros com funções específicas. As permissões são restritas a cada projeto: um Administrador em um projeto pode gerenciar somente aquele projeto, enquanto atua como membro comum, sem permissões especiais, em outro.",
+    "matrix": {
+      "title": "Funções do projeto"
+    },
+    "roles": {
+      "owner": "Proprietário",
+      "admin": "Administrador",
+      "contributor": "Colaborador"
+    },
+    "permissions": {
+      "view-data": "Visualizar dados do projeto",
+      "add-costs": "Adicionar custos e aportes",
+      "review-approve": "Revisar e aprovar",
+      "property-settings": "Configurações dos imóveis",
+      "project-settings": "Configurações do projeto",
+      "manage-member-roles": "Gerenciar funções dos membros"
+    }
+  },
+  "stack": {
+    "badge": "Tecnologias utilizadas",
+    "title": "Uma aplicação full-stack de ponta a ponta",
+    "description": "Uma API Spring Boot com PostgreSQL e um cliente React + TypeScript, projetados em torno de um modelo relacional com funções, revisões e histórico."
+  }
+}
