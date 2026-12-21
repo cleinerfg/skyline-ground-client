@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { toast } from "@/components/ui/toast";
-import { RegisterForm } from "./RegisterForm/RegisterForm";
+import RegisterForm from "./RegisterForm";
 import type { RegisterFormValues } from "./RegisterForm/register-form.schema";
 
 export function RegisterPage() {
