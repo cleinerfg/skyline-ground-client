@@ -1,0 +1,14 @@
+{
+  "REQUIRED": "This field is required.",
+  "INVALID_EMAIL": "Enter a valid email address.",
+  "MAX_LENGTH_255": "This field must contain at most 255 characters.",
+  "PASSWORD_TOO_SHORT": "Password does not meet the minimum length requirement.",
+  "PASSWORD_NO_WHITESPACE": "Password must not contain whitespace.",
+  "PASSWORD_MUST_HAVE_UPPERCASE": "Password must contain at least one uppercase letter.",
+  "PASSWORD_MUST_HAVE_LOWERCASE": "Password must contain at least one lowercase letter.",
+  "PASSWORD_MUST_HAVE_NUMBER": "Password must contain at least one number.",
+  "PASSWORD_MUST_HAVE_SPECIAL_CHARACTER": "Password must contain at least one special character.",
+  "PASSWORD_NO_REPEATING_CHARACTER": "Password must not contain three consecutive identical characters.",
+  "PASSWORD_NO_SEQUENTIAL_CHARACTER": "Password must not contain three consecutive sequential characters.",
+  "PASSWORDS_DO_NOT_MATCH": "Passwords do not match."
+}
