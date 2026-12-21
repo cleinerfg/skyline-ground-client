@@ -1,7 +1,7 @@
-import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { toast } from "@/components/ui/toast";
+import { AuthContent } from "@/app/layout/public/components/AuthContent";
 import RegisterForm from "./RegisterForm";
 import type { RegisterFormValues } from "./RegisterForm/register-form.schema";
 
@@ -21,27 +21,14 @@ export function RegisterPage() {
   }
 
   return (
-    <div className="space-y-6">
-      <div className="space-y-2">
-        <h1 className="text-2xl font-semibold tracking-tight text-foreground">
-          {t("register.title")}
-        </h1>
-        <p className="text-sm text-muted-foreground">
-          {t("register.description")}
-        </p>
-      </div>
-
+    <AuthContent
+      title={t("register.title")}
+      description={t("register.description")}
+      footerText={t("register.hasAccount")}
+      footerLinkText={t("common.signIn")}
+      footerTo="/login"
+    >
       <RegisterForm onSubmit={handleSubmit} />
-
-      <p className="text-center text-sm text-muted-foreground">
-        {t("register.hasAccount")}{" "}
-        <Link
-          to="/login"
-          className="font-medium text-primary underline-offset-4 hover:underline"
-        >
-          {t("common.signIn")}
-        </Link>
-      </p>
-    </div>
+    </AuthContent>
   );
 }

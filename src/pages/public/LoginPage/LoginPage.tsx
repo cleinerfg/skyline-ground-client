@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router-dom";
 
 import { toast } from "@/components/ui/toast";
+import { AuthContent } from "@/app/layout/public/components/AuthContent";
 import LoginForm from "./LoginForm";
 import type { LoginFormValues } from "./LoginForm/login-form.schema";
 
@@ -21,27 +21,14 @@ export function LoginPage() {
   }
 
   return (
-    <div className="space-y-6">
-      <div className="space-y-2">
-        <h1 className="text-2xl font-semibold tracking-tight text-foreground">
-          {t("login.title")}
-        </h1>
-        <p className="text-sm text-muted-foreground">
-          {t("login.description")}
-        </p>
-      </div>
-
+    <AuthContent
+      title={t("login.title")}
+      description={t("login.description")}
+      footerText={t("login.noAccount")}
+      footerLinkText={t("common.createAccount")}
+      footerTo="/register"
+    >
       <LoginForm onSubmit={handleSubmit} />
-
-      <p className="text-center text-sm text-muted-foreground">
-        {t("login.noAccount")}{" "}
-        <Link
-          to="/register"
-          className="font-medium text-primary underline-offset-4 hover:underline"
-        >
-          {t("common.createAccount")}
-        </Link>
-      </p>
-    </div>
+    </AuthContent>
   );
 }
