@@ -4,7 +4,7 @@ import { AuthLayout } from "@/app/layout/public/AuthLayout.tsx";
 import { PublicLayout } from "@/app/layout/public/PublicLayout.tsx";
 import LandingPage from "@/pages/public/LandingPage";
 import RegisterPage from "@/pages/public/RegisterPage";
-import { LoginPage } from "@/pages/public/LoginPage";
+import LoginPage from "@/pages/public/LoginPage";
 
 export const router = createBrowserRouter([
   {
