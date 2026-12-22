@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { Separator } from "@/components/ui/separator.tsx";
-import Brand from "@/app/layout/public/components/Brand.tsx";
+import { Brand } from "@/components/Brand.tsx";
 
 export function PublicFooter() {
   const { t } = useTranslation();
