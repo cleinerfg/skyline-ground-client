@@ -1,0 +1,27 @@
+{
+  "navigation": {
+    "ariaLabel": "Main navigation",
+    "explore": "Explore",
+    "projects": "Projects",
+    "solicitations": "Requests",
+    "account": "Account"
+  },
+  "pages": {
+    "explore": {
+      "title": "Explore projects",
+      "description": "Projects open for you to request participation."
+    },
+    "projects": {
+      "title": "My projects",
+      "description": "Projects you are a member of."
+    },
+    "solicitations": {
+      "title": "Requests",
+      "description": "Join requests you have received and sent."
+    },
+    "account": {
+      "title": "Account",
+      "description": "Your information, preferences, and security."
+    }
+  }
+}
