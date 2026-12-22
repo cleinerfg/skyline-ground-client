@@ -5,6 +5,19 @@ import {
   type ThemeProviderProps,
 } from "./ThemeContext";
 
+function getSystemTheme(): Theme {
+  if (
+    typeof window === "undefined" ||
+    typeof window.matchMedia !== "function"
+  ) {
+    return "dark";
+  }
+
+  return window.matchMedia("(prefers-color-scheme: dark)").matches
+    ? "dark"
+    : "light";
+}
+
 export function ThemeProvider({
   children,
   defaultTheme = "dark",
@@ -13,7 +26,16 @@ export function ThemeProvider({
 }: ThemeProviderProps) {
   const [theme, setTheme] = useState<Theme>(() => {
     try {
-      return (localStorage.getItem(storageKey) as Theme) || defaultTheme;
+      const storedTheme = localStorage.getItem(storageKey) as Theme | null;
+      if (storedTheme === "light" || storedTheme === "dark") {
+        return storedTheme;
+      }
+    } catch {
+      // Ignore read errors
+    }
+
+    try {
+      return getSystemTheme();
     } catch {
       return defaultTheme;
     }
