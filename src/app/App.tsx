@@ -1,11 +1,11 @@
-import { ThemeProvider } from "@/contexts/theme-provider.tsx";
+import { ThemeProvider } from "@/contexts/theme/ThemeProvider";
 import { RouterProvider } from "react-router-dom";
 import { router } from "@/app/router";
 import { Toaster } from "@/components/ui/toast";
 
 function App() {
   return (
-    <ThemeProvider defaultTheme="dark" storageKey="skyline-ground-theme">
+    <ThemeProvider>
       <RouterProvider router={router} />
       <Toaster />
     </ThemeProvider>
