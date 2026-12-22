@@ -1,4 +1,7 @@
 {
+  "brand": {
+    "ariaLabel": "Skyline Ground - Página inicial"
+  },
   "language": {
     "label": "Idioma",
     "name": { "en": "English", "pt-BR": "Português (Brasil)" }
