@@ -1,0 +1,106 @@
+{
+  "REQUEST_FAILED": {
+    "title": "Unable to complete request",
+    "description": "Try again. If the problem persists, contact support."
+  },
+  "SYSTEM_INTEGRITY_ERROR": {
+    "title": "Unexpected server error",
+    "description": "An unexpected error occurred on the server. Try again later."
+  },
+  "INVALID_JSON": {
+    "title": "Invalid data",
+    "description": "The request body is not valid JSON."
+  },
+  "INVALID_PARAM": {
+    "title": "Invalid parameter",
+    "description": "Fix the parameter value and send the request again."
+  },
+  "INVALID_QUERY_PARAMS": {
+    "title": "Invalid query parameters",
+    "description": "Check the URL query filters and try again."
+  },
+  "VALIDATION_FAIL": {
+    "title": "Data validation failed",
+    "description": "Check the submitted data and try again."
+  },
+  "INVALID_PERIOD": {
+    "title": "Invalid period",
+    "description": "The specified date period is not valid."
+  },
+  "RESOURCE_NOT_FOUND": {
+    "title": "Resource not found",
+    "description": "The requested item does not exist or was removed."
+  },
+  "ROUTE_NOT_FOUND": {
+    "title": "Route not found",
+    "description": "The requested endpoint does not exist."
+  },
+  "METHOD_NOT_ALLOWED": {
+    "title": "Method not allowed",
+    "description": "This endpoint does not support the HTTP method."
+  },
+  "TOKEN_REQUIRED": {
+    "title": "Token required",
+    "description": "Send an authentication token to continue."
+  },
+  "TOKEN_INVALID": {
+    "title": "Invalid token",
+    "description": "The token is invalid. Sign in again."
+  },
+  "TOKEN_EXPIRED": {
+    "title": "Session expired",
+    "description": "Sign in again to continue."
+  },
+  "ACCESS_DENIED": {
+    "title": "Access denied",
+    "description": "You do not have permission to perform this operation."
+  },
+  "EMAIL_ALREADY_EXISTS": {
+    "title": "Email already registered",
+    "description": "Use another email address or sign in."
+  },
+  "SAME_EMAIL": {
+    "title": "Email unchanged",
+    "description": "Enter an email address different from the current one."
+  },
+  "INVALID_PASSWORD": {
+    "title": "Invalid password",
+    "description": "Check the password requirements and try again."
+  },
+  "INVALID_CREDENTIALS": {
+    "title": "Invalid credentials",
+    "description": "Check your email and password."
+  },
+  "INVALID_CURRENT_PASSWORD": {
+    "title": "Current password incorrect",
+    "description": "Check the current password and try again."
+  },
+  "SAME_PASSWORD": {
+    "title": "Password unchanged",
+    "description": "Choose a password different from the current one."
+  },
+  "PROJECT_ALREADY_EXISTS": {
+    "title": "Project already exists",
+    "description": "A project with these details already exists."
+  },
+  "PROJECT_SOLICITATION_ALREADY_PENDING": {
+    "title": "Request already pending",
+    "description": "A pending request already exists. Cancel it or wait for an admin to accept or reject it."
+  },
+  "PROJECT_SOLICITATION_NOT_PENDING": {
+    "title": "Request not pending",
+    "description": "You cannot modify a request that is not pending."
+  },
+  "USER_ALREADY_PROJECT_MEMBER": {
+    "title": "User already a member",
+    "description": "Cannot send request. You are already a member of this project."
+  },
+  "PROJECT_MEMBER_ALREADY_HAS_ROLE": {
+    "title": "Member already has role",
+    "description": "The user already has this role in the project."
+  },
+  "OWNER_CANNOT_CHANGE_OWN_ROLE": {
+    "title": "Owner cannot change own role",
+    "description": "Use the transfer project option instead of changing your own role."
+  }
+}

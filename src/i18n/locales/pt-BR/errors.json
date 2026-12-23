@@ -1,0 +1,106 @@
+{
+  "REQUEST_FAILED": {
+    "title": "Não foi possível concluir a solicitação",
+    "description": "Tente novamente. Se o problema persistir, contate o suporte."
+  },
+  "SYSTEM_INTEGRITY_ERROR": {
+    "title": "Erro inesperado no servidor",
+    "description": "Ocorreu uma falha inesperada no servidor. Tente novamente mais tarde."
+  },
+  "INVALID_JSON": {
+    "title": "Dados inválidos",
+    "description": "O corpo da solicitação não está em formato JSON válido."
+  },
+  "INVALID_PARAM": {
+    "title": "Parâmetro inválido",
+    "description": "Corrija o parâmetro informado e envie novamente."
+  },
+  "INVALID_QUERY_PARAMS": {
+    "title": "Parâmetros de consulta inválidos",
+    "description": "Verifique os filtros na URL e envie novamente."
+  },
+  "VALIDATION_FAIL": {
+    "title": "Falha na validação dos dados",
+    "description": "Verifique os dados enviados e tente novamente."
+  },
+  "INVALID_PERIOD": {
+    "title": "Período inválido",
+    "description": "O período de datas informado não é válido."
+  },
+  "RESOURCE_NOT_FOUND": {
+    "title": "Recurso não encontrado",
+    "description": "O item solicitado não existe ou foi removido."
+  },
+  "ROUTE_NOT_FOUND": {
+    "title": "Rota não encontrada",
+    "description": "O endereço solicitado não existe."
+  },
+  "METHOD_NOT_ALLOWED": {
+    "title": "Método não permitido",
+    "description": "Esta operação não aceita o método HTTP enviado."
+  },
+  "TOKEN_REQUIRED": {
+    "title": "Token obrigatório",
+    "description": "Envie um token de autenticação para continuar."
+  },
+  "TOKEN_INVALID": {
+    "title": "Token inválido",
+    "description": "O token informado é inválido. Faça login novamente."
+  },
+  "TOKEN_EXPIRED": {
+    "title": "Sessão expirada",
+    "description": "Faça login novamente para continuar."
+  },
+  "ACCESS_DENIED": {
+    "title": "Acesso negado",
+    "description": "Você não tem permissão para realizar esta operação."
+  },
+  "EMAIL_ALREADY_EXISTS": {
+    "title": "E-mail já cadastrado",
+    "description": "Use outro e-mail ou faça login."
+  },
+  "SAME_EMAIL": {
+    "title": "E-mail igual ao atual",
+    "description": "Informe um e-mail diferente do atual."
+  },
+  "INVALID_PASSWORD": {
+    "title": "Senha inválida",
+    "description": "Verifique os requisitos da senha e tente novamente."
+  },
+  "INVALID_CREDENTIALS": {
+    "title": "Credenciais inválidas",
+    "description": "Verifique o e-mail e a senha."
+  },
+  "INVALID_CURRENT_PASSWORD": {
+    "title": "Senha atual incorreta",
+    "description": "Verifique a senha atual e tente novamente."
+  },
+  "SAME_PASSWORD": {
+    "title": "Senha igual à atual",
+    "description": "Escolha uma senha diferente da atual."
+  },
+  "PROJECT_ALREADY_EXISTS": {
+    "title": "Projeto já existe",
+    "description": "Já existe um projeto com estes dados."
+  },
+  "PROJECT_SOLICITATION_ALREADY_PENDING": {
+    "title": "Solicitação já pendente",
+    "description": "Já existe uma solicitação pendente. Cancele-a ou aguarde um administrador aceitar ou recusar."
+  },
+  "PROJECT_SOLICITATION_NOT_PENDING": {
+    "title": "Solicitação não está pendente",
+    "description": "Não é possível alterar uma solicitação que não está pendente."
+  },
+  "USER_ALREADY_PROJECT_MEMBER": {
+    "title": "Usuário já é membro",
+    "description": "Não é possível enviar solicitação. Você já participa deste projeto."
+  },
+  "PROJECT_MEMBER_ALREADY_HAS_ROLE": {
+    "title": "Membro já possui este papel",
+    "description": "O usuário já tem a função selecionada no projeto."
+  },
+  "OWNER_CANNOT_CHANGE_OWN_ROLE": {
+    "title": "Proprietário não pode alterar o próprio papel",
+    "description": "Use a opção de transferir projeto em vez de alterar o próprio papel."
+  }
+}
