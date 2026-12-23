@@ -15,18 +15,3 @@ export interface ApiError {
   category: ApiErrorCategory;
   timestamp: string;
 }
-
-export interface ApiValidationError extends ApiError {
-  fails: ApiValidationFailure[];
-}
-
-export interface ApiValidationFailure {
-  field: string;
-  errors: string[];
-}
-
-export type JsonViolation = "SYNTAX" | "FORMAT";
-
-export interface ApiInvalidJsonError extends ApiError {
-  violation: JsonViolation;
-}
