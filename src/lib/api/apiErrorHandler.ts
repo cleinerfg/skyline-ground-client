@@ -37,9 +37,12 @@ function showErrorToast(code: ApiErrorCode | "REQUEST_FAILED"): void {
   });
 }
 
-export function handleApiError(error: unknown): void {
-  // Fallback
+export async function handleApiError(error: unknown): Promise<void> {
+  await i18n.loadNamespaces("errors");
+
   if (!isApiError(error) || !isApiErrorCode(error.response.data.title)) {
+    console.error("[API Error Handler] Unrecognized API error:", error);
+
     showErrorToast("REQUEST_FAILED");
     return;
   }
