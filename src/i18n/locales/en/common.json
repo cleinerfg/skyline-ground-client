@@ -18,6 +18,10 @@
       "system": "System"
     }
   },
+  "errorNotice": {
+    "title": "An error occurred while loading the data",
+    "description": "Unable to load the data."
+  },
   "header": {
     "nav": {
       "features": "Features",
