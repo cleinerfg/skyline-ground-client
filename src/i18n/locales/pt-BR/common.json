@@ -4,7 +4,19 @@
   },
   "language": {
     "label": "Idioma",
-    "name": { "en": "English", "pt-BR": "Português (Brasil)" }
+    "options": {
+      "pt-BR": "Português (Brasil)",
+      "en": "English"
+    }
+  },
+  "theme": {
+    "current": "Tema {{current}}",
+    "description": "Alterar tema",
+    "options": {
+      "light": "Claro",
+      "dark": "Escuro",
+      "system": "Sistema"
+    }
   },
   "header": {
     "nav": {
