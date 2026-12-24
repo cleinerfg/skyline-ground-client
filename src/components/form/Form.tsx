@@ -6,6 +6,7 @@ import {
   type SubmitHandler,
   type UseFormReturn,
 } from "react-hook-form";
+import { cn } from "@/lib/utils";
 
 interface FormProps<TFieldValues extends FieldValues> extends Omit<
   ComponentProps<"form">,
@@ -39,7 +40,7 @@ export function Form<TFieldValues extends FieldValues>({
       <form
         {...props}
         onSubmit={handleFormSubmit}
-        className={["space-y-4", className].filter(Boolean).join(" ")}
+        className={cn("space-y-4", className)}
       >
         {children}
       </form>
