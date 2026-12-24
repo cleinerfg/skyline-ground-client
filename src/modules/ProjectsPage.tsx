@@ -1,4 +1,4 @@
-import { AppContent } from "@/app/layout/app/components/AppContent";
+import { AppContent } from "../components/layout/app/components/AppContent";
 
 export default function ProjectsPage() {
   return (

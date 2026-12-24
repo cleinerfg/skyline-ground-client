@@ -1,7 +1,7 @@
 import type { RouteObject } from "react-router-dom";
 
-import { AuthLayout } from "./layout/AuthLayout";
-import { PublicLayout } from "./layout/PublicLayout";
+import { AuthLayout } from "../components/layout/public/AuthLayout";
+import { PublicLayout } from "../components/layout/public/PublicLayout";
 import LandingPage from "./LandingPage";
 import LoginPage from "./LoginPage";
 import RegisterPage from "./RegisterPage";

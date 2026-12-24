@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
 
-import { PublicFooter } from "@/pages/layout/components/PublicFooter";
-import { PublicHeader } from "@/pages/layout/components/PublicHeader";
+import { PublicFooter } from "@/components/layout/public/components/PublicFooter";
+import { PublicHeader } from "@/components/layout/public/components/PublicHeader";
 
 export function PublicLayout() {
   return (
