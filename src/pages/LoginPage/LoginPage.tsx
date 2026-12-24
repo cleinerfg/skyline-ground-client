@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 
-import { AuthContent } from "@/pages/layout/components/AuthContent";
+import { AuthContent } from "@/components/layout/public/components/AuthContent";
 import { useLogin } from "@/modules/auth/hooks/useLogin";
 
 import LoginForm from "./LoginForm";

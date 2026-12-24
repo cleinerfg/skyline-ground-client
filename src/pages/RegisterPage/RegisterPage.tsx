@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 
 import { toast } from "@/components/ui/toast";
-import { AuthContent } from "@/pages/layout/components/AuthContent";
+import { AuthContent } from "@/components/layout/public/components/AuthContent";
 import { useRegister } from "@/modules/auth/hooks/useRegister";
 
 import RegisterForm from "./RegisterForm";
