@@ -21,5 +21,18 @@
     "description": "Gestão de projetos imobiliários, custos, aportes de capital e obras em um só lugar.",
     "copyright": "© {{year}} Skyline Ground. Todos os direitos reservados.",
     "tagline": "Feito para uma gestão imobiliária mais inteligente."
+  },
+  "feedback": {
+    "routeNotFound": {
+      "title": "Página não encontrada",
+      "description": "A página que você está procurando não existe ou foi movida.",
+      "authenticatedAction": "Voltar ao aplicativo",
+      "unauthenticatedAction": "Voltar ao início"
+    },
+    "requiredAuth": {
+      "title": "Autenticação necessária",
+      "description": "Você precisa estar autenticado para acessar esta página. Faça login para continuar.",
+      "action": "Entrar"
+    }
   }
 }
