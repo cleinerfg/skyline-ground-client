@@ -1,22 +1,22 @@
 import { useTranslation } from "react-i18next";
+import { useNavigate } from "react-router-dom";
 
-import { toast } from "@/components/ui/toast";
 import { AuthContent } from "@/app/layout/public/components/AuthContent";
+import { useLogin } from "@/modules/auth/hooks/useLogin";
+
 import LoginForm from "./LoginForm";
-import type { LoginFormValues } from "./LoginForm/login-form.schema";
+import type { LoginFormValues } from "./LoginForm/loginForm.schema";
 
 export function LoginPage() {
   const { t } = useTranslation("auth");
+  const navigate = useNavigate();
+  const loginMutation = useLogin();
 
-  function handleSubmit(data: LoginFormValues) {
-    toast.add({
-      title: "Test Submission",
-      type: "info",
-      description: (
-        <pre className="overflow-x-auto text-xs">
-          {JSON.stringify(data, null, 2)}
-        </pre>
-      ),
+  async function handleSubmit(data: LoginFormValues): Promise<void> {
+    await loginMutation.mutateAsync(data, {
+      onSuccess: () => {
+        navigate("/app/explore");
+      },
     });
   }
 

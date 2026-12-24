@@ -43,3 +43,5 @@ void i18n
   });
 
 i18n.on("languageChanged", syncHtmlLang);
+
+export default i18n;

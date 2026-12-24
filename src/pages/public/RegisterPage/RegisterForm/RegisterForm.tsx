@@ -13,14 +13,14 @@ import { FieldGroup } from "@/components/ui/field.tsx";
 import {
   registerFormSchema,
   type RegisterFormValues,
-} from "./register-form.schema";
+} from "./registerForm.schema";
 
 interface RegisterFormProps {
   onSubmit: (data: RegisterFormValues) => void;
 }
 
 export function RegisterForm({ onSubmit }: RegisterFormProps) {
-  const { t: tAuth } = useTranslation("auth");
+  const { t } = useTranslation("auth");
 
   const form = useForm<RegisterFormValues>({
     resolver: zodResolver(registerFormSchema),
@@ -38,7 +38,7 @@ export function RegisterForm({ onSubmit }: RegisterFormProps) {
         <FormTextField<RegisterFormValues>
           name="name"
           id="name"
-          label={tAuth("register.name.label")}
+          label={t("register.name.label")}
           autoComplete="name"
         />
 
@@ -46,8 +46,8 @@ export function RegisterForm({ onSubmit }: RegisterFormProps) {
           name="email"
           id="email"
           type="email"
-          label={tAuth("common.email.label")}
-          placeholder={tAuth("common.email.placeholder")}
+          label={t("common.email.label")}
+          placeholder={t("common.email.placeholder")}
           autoComplete="email"
         />
 
@@ -55,24 +55,27 @@ export function RegisterForm({ onSubmit }: RegisterFormProps) {
           <FormPasswordField<RegisterFormValues>
             name="password"
             id="password"
-            label={tAuth("common.password.label")}
-            showLabel={tAuth("common.password.show")}
-            hideLabel={tAuth("common.password.hide")}
+            label={t("common.password.label")}
+            showLabel={t("common.password.show")}
+            hideLabel={t("common.password.hide")}
             autoComplete="new-password"
           />
 
           <FormPasswordField<RegisterFormValues>
             name="confirmPassword"
             id="confirm-password"
-            label={tAuth("register.confirmPassword.label")}
-            showLabel={tAuth("register.confirmPassword.show")}
-            hideLabel={tAuth("register.confirmPassword.hide")}
+            label={t("register.confirmPassword.label")}
+            showLabel={t("register.confirmPassword.show")}
+            hideLabel={t("register.confirmPassword.hide")}
             autoComplete="new-password"
           />
         </div>
       </FieldGroup>
 
-      <FormSubmitButton label={tAuth("register.submit")} />
+      <FormSubmitButton
+        label={t("register.submit")}
+        submittingLabel={t("register.submitting")}
+      />
     </Form>
   );
 }
