@@ -12,7 +12,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet.tsx";
 import { Brand } from "@/components/Brand.tsx";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { LanguageSwitcher } from "@/app/layout/public/components/LanguageSwitcher";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 
 const navItems = [
