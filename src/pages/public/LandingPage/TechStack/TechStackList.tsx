@@ -22,9 +22,9 @@ interface TechStackListProps {
 
 export function TechStackList({ stack = DEFAULT_STACK }: TechStackListProps) {
   return (
-    <div className="mt-8 flex flex-wrap justify-center gap-2">
+    <div className="mx-auto mt-10 flex max-w-4xl flex-wrap justify-center gap-2 md:mt-12">
       {stack.map((tech) => (
-        <Badge variant="outline" className="px-3 py-1 text-sm">
+        <Badge key={tech.id} variant="outline" className="px-3 py-1 text-sm">
           {tech.label}
         </Badge>
       ))}
