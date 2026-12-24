@@ -1,13 +1,13 @@
 import { createBrowserRouter, Navigate } from "react-router-dom";
 
-import { AuthLayout } from "@/app/layout/public/AuthLayout";
-import { PublicLayout } from "@/app/layout/public/PublicLayout";
+import { AuthLayout } from "@/pages/layout/AuthLayout";
+import { PublicLayout } from "@/pages/layout/PublicLayout";
 import { AppLayout } from "@/app/layout/app/AppLayout";
 import { ProtectedRoute } from "@/app/router/ProtectedRoute";
 
-import LandingPage from "@/pages/public/LandingPage";
-import RegisterPage from "@/pages/public/RegisterPage";
-import LoginPage from "@/pages/public/LoginPage";
+import LandingPage from "@/pages/LandingPage";
+import RegisterPage from "@/pages/RegisterPage";
+import LoginPage from "@/pages/LoginPage";
 
 import ExplorePage from "@/pages/app/ExplorePage";
 import ProjectsPage from "@/pages/app/ProjectsPage";
