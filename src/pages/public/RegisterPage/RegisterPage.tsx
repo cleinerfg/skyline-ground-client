@@ -6,7 +6,7 @@ import { AuthContent } from "@/app/layout/public/components/AuthContent";
 import { useRegister } from "@/modules/auth/hooks/useRegister";
 
 import RegisterForm from "./RegisterForm";
-import type { RegisterFormValues } from "./RegisterForm/register-form.schema";
+import type { RegisterFormValues } from "./RegisterForm/registerForm.schema";
 
 export function RegisterPage() {
   const { t } = useTranslation("auth");

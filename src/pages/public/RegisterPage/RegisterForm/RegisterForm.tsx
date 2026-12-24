@@ -13,7 +13,7 @@ import { FieldGroup } from "@/components/ui/field.tsx";
 import {
   registerFormSchema,
   type RegisterFormValues,
-} from "./register-form.schema";
+} from "./registerForm.schema";
 
 interface RegisterFormProps {
   onSubmit: (data: RegisterFormValues) => void;

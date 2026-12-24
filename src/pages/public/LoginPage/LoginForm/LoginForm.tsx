@@ -10,7 +10,7 @@ import {
 } from "@/components/form/index.ts";
 import { FieldGroup } from "@/components/ui/field.tsx";
 
-import { loginFormSchema, type LoginFormValues } from "./login-form.schema";
+import { loginFormSchema, type LoginFormValues } from "./loginForm.schema";
 
 interface LoginFormProps {
   onSubmit: (data: LoginFormValues) => void;
