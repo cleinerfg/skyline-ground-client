@@ -26,6 +26,12 @@
       "email": "Email",
       "password": "Password",
       "settings": "Settings"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "memberSince": "Member since",
+      "logout": "Log out"
     }
   }
 }

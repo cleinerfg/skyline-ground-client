@@ -26,6 +26,12 @@
       "email": "E-mail",
       "password": "Senha",
       "settings": "Configurações"
+    },
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "memberSince": "Membro desde",
+      "logout": "Sair"
     }
   }
 }
