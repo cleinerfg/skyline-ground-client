@@ -21,5 +21,18 @@
     "description": "Real estate project management, costs, capital injections and construction in one place.",
     "copyright": "© {{year}} Skyline Ground. All rights reserved.",
     "tagline": "Built for smarter real estate management."
+  },
+  "feedback": {
+    "routeNotFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist or may have been moved.",
+      "authenticatedAction": "Back to application",
+      "unauthenticatedAction": "Back to home"
+    },
+    "requiredAuth": {
+      "title": "Authentication required",
+      "description": "You must be authenticated to access this page. Sign in to continue.",
+      "action": "Sign in"
+    }
   }
 }
