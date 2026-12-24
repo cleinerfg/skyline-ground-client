@@ -6,19 +6,17 @@
     "solicitations": "Solicitações",
     "account": "Conta"
   },
-  "pages": {
-    "explore": {
-      "title": "Explorar projetos",
-      "description": "Projetos abertos para você pedir participação."
-    },
-    "projects": {
-      "title": "Meus projetos",
-      "description": "Projetos em que você participa."
-    },
-    "solicitations": {
-      "title": "Solicitações",
-      "description": "Pedidos de entrada que você recebeu e enviou."
-    }
+  "explore": {
+    "title": "Explorar projetos",
+    "description": "Projetos abertos para você pedir participação."
+  },
+  "projects": {
+    "title": "Meus projetos",
+    "description": "Projetos em que você participa."
+  },
+  "solicitations": {
+    "title": "Solicitações",
+    "description": "Pedidos de entrada que você recebeu e enviou."
   },
   "account": {
     "title": "Conta",

@@ -15,10 +15,10 @@ export function AppContent({ page, children }: AppContentProps) {
     <>
       <header>
         <h1 className="text-2xl font-bold tracking-tight md:text-[26px]">
-          {t(`pages.${page}.title`)}
+          {t(`${page}.title`)}
         </h1>
         <p className="mt-1 text-sm text-muted-foreground">
-          {t(`pages.${page}.description`)}
+          {t(`${page}.description`)}
         </p>
       </header>
 
