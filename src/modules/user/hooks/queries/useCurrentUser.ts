@@ -10,6 +10,6 @@ export function useCurrentUser() {
   return useQuery({
     queryKey: CURRENT_USER_QUERY_KEY,
     queryFn: userApi.getCurrentUser,
-    enabled: Boolean(tokenStorage.get()),
+    enabled: tokenStorage.hasToken(),
   });
 }
