@@ -18,10 +18,16 @@
     "solicitations": {
       "title": "Requests",
       "description": "Join requests you have received and sent."
-    },
-    "account": {
-      "title": "Account",
-      "description": "Your information, preferences, and security."
+    }
+  },
+  "account": {
+    "title": "Account",
+    "description": "Your data, preferences, and security.",
+    "tabs": {
+      "profile": "Profile",
+      "email": "Email",
+      "password": "Password",
+      "settings": "Settings"
     }
   }
 }
