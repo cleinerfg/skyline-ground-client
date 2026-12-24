@@ -38,22 +38,22 @@ export function PermissionMatrixCard() {
   const { t } = useTranslation("landing");
 
   return (
-    <Card className="lg:col-span-3">
-      <CardHeader>
+    <Card className="w-full">
+      <CardHeader className="px-4 sm:px-6">
         <CardTitle className="flex items-center gap-2 text-base">
           <Users className="h-4 w-4 text-primary" />
           {t("access.matrix.title")}
         </CardTitle>
       </CardHeader>
 
-      <CardContent>
-        <div className="grid grid-cols-4 gap-y-3 text-sm">
+      <CardContent className="px-4 sm:px-6">
+        <div className="grid grid-cols-[minmax(0,1fr)_repeat(3,4rem)] gap-y-3 text-sm sm:grid-cols-[minmax(0,1fr)_repeat(3,7rem)]">
           <div />
 
           {ROLES.map((role) => (
             <div
               key={role}
-              className="text-center text-xs font-medium text-muted-foreground"
+              className="text-center text-[0.6875rem] font-medium text-muted-foreground sm:text-xs"
             >
               {t(`access.roles.${role}`)}
             </div>
@@ -61,12 +61,12 @@ export function PermissionMatrixCard() {
 
           {PERMISSIONS.map((permission) => (
             <div key={permission.label} className="contents">
-              <div className="border-t pt-3">{t(permission.label)}</div>
+              <div className="border-t pt-3 pr-2">{t(permission.label)}</div>
 
               {ROLES.map((role) => (
                 <div
                   key={`${permission.label}-${role}`}
-                  className="flex justify-center border-t pt-3"
+                  className="flex items-center justify-center border-t pt-3"
                 >
                   {permission.access[role] ? (
                     <Check className="h-4 w-4 text-primary" />
