@@ -6,7 +6,7 @@ export function DashboardPreview() {
   const { t } = useTranslation("landing");
 
   return (
-    <div className="relative mx-auto max-w-5xl px-6">
+    <div className="mx-auto mt-12 max-w-5xl md:mt-16">
       <div className="rounded-2xl border bg-card/50 p-4 shadow-2xl backdrop-blur md:p-6">
         <div className="mb-4 flex items-center gap-2">
           <span className="h-3 w-3 rounded-full bg-muted-foreground/30" />
