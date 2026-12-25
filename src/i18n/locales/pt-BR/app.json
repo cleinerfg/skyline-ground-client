@@ -46,11 +46,8 @@
     },
     "updatePassword": {
       "current": "Senha atual",
-      "currentPlaceholder": "Digite sua senha atual",
       "new": "Nova senha",
-      "newPlaceholder": "Digite sua nova senha",
       "confirm": "Confirmar nova senha",
-      "confirmPlaceholder": "Confirme sua nova senha",
       "submit": "Atualizar senha",
       "submitting": "Atualizando senha...",
       "success": {
