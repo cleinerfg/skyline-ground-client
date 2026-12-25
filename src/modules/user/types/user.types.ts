@@ -8,3 +8,8 @@ export interface User {
 export interface UpdateEmailRequest {
   email: string;
 }
+
+export interface UpdatePasswordRequest {
+  currentPassword: string;
+  newPassword: string;
+}

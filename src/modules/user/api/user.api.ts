@@ -1,6 +1,10 @@
 import { api } from "@/lib/api/api";
 
-import type { UpdateEmailRequest, User } from "../types/user.types";
+import type {
+  UpdateEmailRequest,
+  UpdatePasswordRequest,
+  User,
+} from "../types/user.types";
 
 export const userApi = {
   async getCurrentUser(): Promise<User> {
@@ -13,5 +17,9 @@ export const userApi = {
     const { data } = await api.patch<User>("/users/me/email", request);
 
     return data;
+  },
+
+  async updatePassword(request: UpdatePasswordRequest): Promise<void> {
+    await api.patch<void>("/users/me/password", request);
   },
 };
