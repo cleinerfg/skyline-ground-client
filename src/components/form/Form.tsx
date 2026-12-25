@@ -29,7 +29,10 @@ export function Form<TFieldValues extends FieldValues>({
   className,
   ...props
 }: FormProps<TFieldValues>) {
-  const submit = form.handleSubmit(onSubmit);
+  const submit = form.handleSubmit(async (data, event) => {
+    await onSubmit(data, event);
+    form.reset();
+  });
 
   const handleFormSubmit: ComponentProps<"form">["onSubmit"] = (event) => {
     submit(event).catch(ignoreApiError);
