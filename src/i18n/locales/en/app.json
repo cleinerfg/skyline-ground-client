@@ -32,6 +32,13 @@
       "email": "Email",
       "memberSince": "Member since",
       "logout": "Log out"
+    },
+    "updateEmail": {
+      "current": "Current e-mail",
+      "new": "New e-mail",
+      "placeholder": "new@email.com",
+      "submit": "Update e-mail",
+      "submitting": "Updating e-mail..."
     }
   }
 }

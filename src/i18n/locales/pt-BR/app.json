@@ -32,6 +32,13 @@
       "email": "E-mail",
       "memberSince": "Membro desde",
       "logout": "Sair"
+    },
+    "updateEmail": {
+      "current": "E-mail atual",
+      "new": "Novo e-mail",
+      "placeholder": "novo@email.com",
+      "submit": "Atualizar e-mail",
+      "submitting": "Atualizando e-mail..."
     }
   }
 }
