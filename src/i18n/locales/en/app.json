@@ -39,6 +39,16 @@
       "placeholder": "new@email.com",
       "submit": "Update e-mail",
       "submitting": "Updating e-mail..."
+    },
+    "updatePassword": {
+      "current": "Current password",
+      "currentPlaceholder": "Enter your current password",
+      "new": "New password",
+      "newPlaceholder": "Enter your new password",
+      "confirm": "Confirm new password",
+      "confirmPlaceholder": "Confirm your new password",
+      "submit": "Update password",
+      "submitting": "Updating password..."
     }
   }
 }
