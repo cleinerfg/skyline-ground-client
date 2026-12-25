@@ -38,7 +38,11 @@
       "new": "Novo e-mail",
       "placeholder": "novo@email.com",
       "submit": "Atualizar e-mail",
-      "submitting": "Atualizando e-mail..."
+      "submitting": "Atualizando e-mail...",
+      "success": {
+        "title": "E-mail atualizado",
+        "description": "Seu e-mail foi atualizado com sucesso."
+      }
     },
     "updatePassword": {
       "current": "Senha atual",
@@ -48,7 +52,11 @@
       "confirm": "Confirmar nova senha",
       "confirmPlaceholder": "Confirme sua nova senha",
       "submit": "Atualizar senha",
-      "submitting": "Atualizando senha..."
+      "submitting": "Atualizando senha...",
+      "success": {
+        "title": "Senha atualizada",
+        "description": "Sua senha foi atualizada com sucesso."
+      }
     }
   }
 }

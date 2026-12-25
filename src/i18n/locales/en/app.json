@@ -38,7 +38,11 @@
       "new": "New e-mail",
       "placeholder": "new@email.com",
       "submit": "Update e-mail",
-      "submitting": "Updating e-mail..."
+      "submitting": "Updating e-mail...",
+      "success": {
+        "title": "Email updated",
+        "description": "Your email has been updated successfully."
+      }
     },
     "updatePassword": {
       "current": "Current password",
@@ -48,7 +52,11 @@
       "confirm": "Confirm new password",
       "confirmPlaceholder": "Confirm your new password",
       "submit": "Update password",
-      "submitting": "Updating password..."
+      "submitting": "Updating password...",
+      "success": {
+        "title": "Password updated",
+        "description": "Your password has been updated successfully."
+      }
     }
   }
 }
