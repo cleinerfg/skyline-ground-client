@@ -12,3 +12,5 @@ export const registerFormSchema = z
     message: "PASSWORDS_DO_NOT_MATCH",
     path: ["confirmPassword"],
   });
+
+export type RegisterFormValues = z.infer<typeof registerFormSchema>;
