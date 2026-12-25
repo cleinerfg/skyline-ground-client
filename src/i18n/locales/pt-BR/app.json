@@ -6,22 +6,54 @@
     "solicitations": "Solicitações",
     "account": "Conta"
   },
-  "pages": {
-    "explore": {
-      "title": "Explorar projetos",
-      "description": "Projetos abertos para você pedir participação."
+  "explore": {
+    "title": "Explorar projetos",
+    "description": "Projetos abertos para você pedir participação."
+  },
+  "projects": {
+    "title": "Meus projetos",
+    "description": "Projetos em que você participa."
+  },
+  "solicitations": {
+    "title": "Solicitações",
+    "description": "Pedidos de entrada que você recebeu e enviou."
+  },
+  "account": {
+    "title": "Conta",
+    "description": "Seus dados, preferências e segurança.",
+    "tabs": {
+      "profile": "Perfil",
+      "email": "E-mail",
+      "password": "Senha",
+      "settings": "Configurações"
     },
-    "projects": {
-      "title": "Meus projetos",
-      "description": "Projetos em que você participa."
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "memberSince": "Membro desde",
+      "logout": "Sair"
     },
-    "solicitations": {
-      "title": "Solicitações",
-      "description": "Pedidos de entrada que você recebeu e enviou."
+    "updateEmail": {
+      "current": "E-mail atual",
+      "new": "Novo e-mail",
+      "placeholder": "novo@email.com",
+      "submit": "Atualizar e-mail",
+      "submitting": "Atualizando e-mail...",
+      "success": {
+        "title": "E-mail atualizado",
+        "description": "Seu e-mail foi atualizado com sucesso."
+      }
     },
-    "account": {
-      "title": "Conta",
-      "description": "Seus dados, preferências e segurança."
+    "updatePassword": {
+      "current": "Senha atual",
+      "new": "Nova senha",
+      "confirm": "Confirmar nova senha",
+      "submit": "Atualizar senha",
+      "submitting": "Atualizando senha...",
+      "success": {
+        "title": "Senha atualizada",
+        "description": "Sua senha foi atualizada com sucesso."
+      }
     }
   }
 }

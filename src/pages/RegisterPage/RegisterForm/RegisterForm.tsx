@@ -56,8 +56,6 @@ export function RegisterForm({ onSubmit }: RegisterFormProps) {
             name="password"
             id="password"
             label={t("common.password.label")}
-            showLabel={t("common.password.show")}
-            hideLabel={t("common.password.hide")}
             autoComplete="new-password"
           />
 
@@ -65,8 +63,6 @@ export function RegisterForm({ onSubmit }: RegisterFormProps) {
             name="confirmPassword"
             id="confirm-password"
             label={t("register.confirmPassword.label")}
-            showLabel={t("register.confirmPassword.show")}
-            hideLabel={t("register.confirmPassword.hide")}
             autoComplete="new-password"
           />
         </div>

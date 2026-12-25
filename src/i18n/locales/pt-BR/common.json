@@ -18,6 +18,10 @@
       "system": "Sistema"
     }
   },
+  "errorNotice": {
+    "title": "Ocorreu um erro ao carregar os dados",
+    "description": "Não foi possível carregar os dados."
+  },
   "header": {
     "nav": {
       "features": "Funcionalidades",

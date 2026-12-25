@@ -1,6 +1,7 @@
 import { Eye, EyeOff } from "lucide-react";
-import { type ComponentProps, useState } from "react";
+import { useState } from "react";
 import type { FieldPath, FieldValues } from "react-hook-form";
+import { useTranslation } from "react-i18next";
 
 import { Button } from "@/components/ui/button.tsx";
 import { Input } from "@/components/ui/input.tsx";
@@ -10,15 +11,11 @@ import { FormField } from "./FormField.tsx";
 interface FormPasswordFieldProps<
   TFieldValues extends FieldValues,
   TName extends FieldPath<TFieldValues>,
-> extends Omit<
-  ComponentProps<typeof Input>,
-  "type" | "name" | "defaultValue" | "value" | "onChange" | "onBlur"
 > {
   name: TName;
   label: string;
   id: string;
-  showLabel: string;
-  hideLabel: string;
+  autoComplete?: string;
 }
 
 export function FormPasswordField<
@@ -28,11 +25,9 @@ export function FormPasswordField<
   name,
   label,
   id,
-  showLabel,
-  hideLabel,
-  className,
-  ...inputProps
+  autoComplete,
 }: FormPasswordFieldProps<TFieldValues, TName>) {
+  const { t } = useTranslation("auth");
   const [visible, setVisible] = useState(false);
 
   return (
@@ -40,12 +35,12 @@ export function FormPasswordField<
       {({ field, fieldState }) => (
         <div className="relative">
           <Input
-            {...inputProps}
             {...field}
             id={id}
             type={visible ? "text" : "password"}
+            autoComplete={autoComplete}
             aria-invalid={fieldState.invalid}
-            className={["pr-10", className].filter(Boolean).join(" ")}
+            className="pr-10"
           />
 
           <Button
@@ -54,7 +49,9 @@ export function FormPasswordField<
             size="icon"
             className="absolute top-0 right-0 h-full w-10 text-muted-foreground hover:bg-transparent"
             onClick={() => setVisible((prev) => !prev)}
-            aria-label={visible ? hideLabel : showLabel}
+            aria-label={
+              visible ? t("common.password.hide") : t("common.password.show")
+            }
             aria-pressed={visible}
             tabIndex={-1}
           >
