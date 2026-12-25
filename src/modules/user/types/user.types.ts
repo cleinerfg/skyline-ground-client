@@ -4,3 +4,7 @@ export interface User {
   email: string;
   createdAt: string;
 }
+
+export interface UpdateEmailRequest {
+  email: string;
+}
